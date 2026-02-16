@@ -187,7 +187,7 @@ export default function Home() {
         </button>
 
         {isBotOpen && (
-          <div className="absolute bottom-20 right-0 w-[350px] md:w-[400px] h-[500px] bg-[#050c1a] border border-white/5 rounded-[2.5rem] shadow-2xl flex flex-col overflow-hidden animate-in slide-in-from-bottom-5 duration-500 backdrop-blur-3xl">
+          <div className="fixed bottom-24 right-4 left-4 md:left-auto md:right-8 md:bottom-28 md:w-[400px] w-auto h-[500px] max-h-[70vh] bg-[#050c1a] border border-white/5 rounded-[2.5rem] shadow-2xl flex flex-col overflow-hidden animate-in slide-in-from-bottom-5 duration-500 backdrop-blur-3xl">
             <div className="p-6 bg-emerald-500 flex items-center gap-3">
               <div className="w-10 h-10 bg-slate-950 rounded-full flex items-center justify-center">
                 <Bot size={20} className="text-emerald-400" />
@@ -231,7 +231,7 @@ export default function Home() {
         </div>
 
         <div className="relative z-10 container mx-auto px-4 text-center mt-[-4vh]">
-          <h1 data-aos="zoom-out" className="text-7xl md:text-9xl font-black mb-2 tracking-tighter italic uppercase leading-none">
+          <h1 data-aos="zoom-out" className="text-5xl sm:text-6xl md:text-9xl font-black mb-2 tracking-tighter italic uppercase leading-none">
             Ramadhan <span className="text-emerald-400 drop-shadow-[0_0_30px_rgba(16,185,129,0.3)]">2026</span>
           </h1>
 

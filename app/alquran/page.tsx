@@ -240,10 +240,6 @@ export default function AlQuranPage() {
           )}
         </div>
       </div>
-
-      <div className="mt-20 text-center opacity-20">
-        <p className="text-[9px] font-black uppercase tracking-[0.5em] text-white italic">Veritas Creative Studio • 2026</p>
-      </div>
     </main>
   );
 }
